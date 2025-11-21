@@ -99,7 +99,7 @@ border-radius: 5px;
 
 @keyframes scroll {
   0% { transform: translateX(0); }
-  100% { transform: translateX(-70%); }
+  100% { transform: translateX(100%); }
 }
 /* section6 */
 
@@ -138,4 +138,8 @@ border-radius: 5px;
 /* Carousel captions */
 .dark-mode .carousel-caption {
   color: white;
+}
+
+@media only screen and(max-width:575px){
+  .section1
 }
